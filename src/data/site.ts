@@ -20,14 +20,6 @@ export const websites: WebsiteProject[] = [
     tags: ["Portfolio", "Video Editing", "Creative"],
   },
   {
-    id: "3d-lithos",
-    title: "Lithos",
-    description:
-      "A premium 3D lithography showcase with cinematic visuals, smooth interactions, and a memorable brand experience.",
-    url: "https://3-d-lithos.vercel.app/",
-    tags: ["3D", "Animation", "Brand Experience"],
-  },
-  {
     id: "grantly",
     title: "Grantly",
     description:
